@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: mscloudgatway
+  cloud:
+    gateway:
+      discovery:
+        locator:
+          enabled: true #localiza os microsservi�os
+          lower-case-service-id: true  #localiza eles em caixa baixa igual esta na classe main ex: msclientes
+  security:  # configuração para usar a segurança com keycloak
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8081/realms/mscourserealm #url que foi pega na pagina do keycloak apois ter criado um client, na parte realm setting -> endpoint -> issuer
+
+server:
+  port: 8080  #tanto gatewy quanto eureka tem portas fixas
+
+eureka:
+  client:
+    fetch-registry: true
+    register-with-eureka: true
+    service-url:
+      defaultZone: http://cursoms-eureka-user:ecok-user-eeuramssur@localhost:8761/eureka # url onde o serviço vai ser geristrado q é no eureka precisa passar o usuario e a senha do eureka cursoms-eureka-user:ecok-user-eeuramssur@

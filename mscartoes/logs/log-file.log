@@ -1,0 +1,120 @@
+2025-07-22 01:26:47.763  INFO 18980 --- [main] c.a.mscartoes.MscartoesApplicationTests  : Starting MscartoesApplicationTests using Java 17.0.13 on DESKTOP-A9M5LTP with PID 18980 (started by anafe in C:\Users\anafe\OneDrive\Documentos\workspace-estagio\Microsserviços\mscartoes\mscartoes)
+2025-07-22 01:26:47.768  INFO 18980 --- [main] c.a.mscartoes.MscartoesApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-07-22 01:26:48.724  INFO 18980 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-22 01:26:48.836  INFO 18980 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 102 ms. Found 2 JPA repository interfaces.
+2025-07-22 01:26:49.092  INFO 18980 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=a20f6f1a-5142-3cdc-a6e0-f7a9ede045e3
+2025-07-22 01:26:49.527  INFO 18980 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-07-22 01:26:49.689  INFO 18980 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-07-22 01:26:49.754  INFO 18980 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-22 01:26:49.801  INFO 18980 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.9.Final
+2025-07-22 01:26:49.946  INFO 18980 --- [main] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2025-07-22 01:26:50.059  INFO 18980 --- [main] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2025-07-22 01:26:50.541  INFO 18980 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-07-22 01:26:50.547  INFO 18980 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-22 01:26:51.199  WARN 18980 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-07-22 01:26:53.998  INFO 18980 --- [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-07-22 01:26:54.121  WARN 18980 --- [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-07-22 01:26:54.132  INFO 18980 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoint(s) beneath base path '/actuator'
+2025-07-22 01:26:54.216  INFO 18980 --- [main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [cursoms-rabbitmq:5672]
+2025-07-22 01:26:55.227  INFO 18980 --- [main] o.s.a.r.l.SimpleMessageListenerContainer : Broker not available; cannot force queue declarations during start: java.net.UnknownHostException: Este host não é conhecido (cursoms-rabbitmq)
+2025-07-22 01:26:55.234  INFO 18980 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [cursoms-rabbitmq:5672]
+2025-07-22 01:26:55.247  INFO 18980 --- [main] c.a.mscartoes.MscartoesApplicationTests  : Started MscartoesApplicationTests in 7.91 seconds (JVM running for 8.704)
+2025-07-22 01:26:55.476  INFO 18980 --- [SpringApplicationShutdownHook] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-07-22 01:26:55.479  INFO 18980 --- [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application MSCARTOES with eureka with status DOWN
+2025-07-22 01:26:55.483  INFO 18980 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Waiting for workers to finish.
+2025-07-22 01:26:55.484  INFO 18980 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Successfully waited for workers to finish.
+2025-07-22 01:26:55.493  INFO 18980 --- [SpringApplicationShutdownHook] o.s.a.r.l.SimpleMessageListenerContainer : Shutdown ignored - container is already stopped
+2025-07-22 01:26:55.494  INFO 18980 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-22 01:26:55.494  INFO 18980 --- [SpringApplicationShutdownHook] .SchemaDropperImpl$DelayedDropActionImpl : HHH000477: Starting delayed evictData of schema as part of SessionFactory shut-down'
+2025-07-22 01:26:55.498  INFO 18980 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-07-22 01:26:55.502  INFO 18980 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-07-22 02:07:30.559  INFO 11524 --- [main] c.a.mscartoes.MscartoesApplicationTests  : Starting MscartoesApplicationTests using Java 17.0.13 on DESKTOP-A9M5LTP with PID 11524 (started by anafe in C:\Users\anafe\OneDrive\Documentos\workspace-estagio\Microsserviços\projeto-microservice\mscartoes\mscartoes)
+2025-07-22 02:07:30.561  INFO 11524 --- [main] c.a.mscartoes.MscartoesApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-07-22 02:07:31.512  INFO 11524 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-22 02:07:31.631  INFO 11524 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 111 ms. Found 2 JPA repository interfaces.
+2025-07-22 02:07:31.923  INFO 11524 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=a20f6f1a-5142-3cdc-a6e0-f7a9ede045e3
+2025-07-22 02:07:32.370  INFO 11524 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-07-22 02:07:32.541  INFO 11524 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-07-22 02:07:32.598  INFO 11524 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-22 02:07:32.649  INFO 11524 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.9.Final
+2025-07-22 02:07:32.795  INFO 11524 --- [main] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2025-07-22 02:07:32.892  INFO 11524 --- [main] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2025-07-22 02:07:33.358  INFO 11524 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-07-22 02:07:33.365  INFO 11524 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-22 02:07:33.982  WARN 11524 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-07-22 02:07:37.174  INFO 11524 --- [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-07-22 02:07:37.321  WARN 11524 --- [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-07-22 02:07:37.336  INFO 11524 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoint(s) beneath base path '/actuator'
+2025-07-22 02:07:37.444  INFO 11524 --- [main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [cursoms-rabbitmq:5672]
+2025-07-22 02:07:38.468  INFO 11524 --- [main] o.s.a.r.l.SimpleMessageListenerContainer : Broker not available; cannot force queue declarations during start: java.net.UnknownHostException: Este host não é conhecido (cursoms-rabbitmq)
+2025-07-22 02:07:38.476  INFO 11524 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [cursoms-rabbitmq:5672]
+2025-07-22 02:07:38.492  INFO 11524 --- [main] c.a.mscartoes.MscartoesApplicationTests  : Started MscartoesApplicationTests in 8.36 seconds (JVM running for 9.129)
+2025-07-22 02:07:38.725  INFO 11524 --- [SpringApplicationShutdownHook] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-07-22 02:07:38.728  INFO 11524 --- [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application MSCARTOES with eureka with status DOWN
+2025-07-22 02:07:38.732  INFO 11524 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Waiting for workers to finish.
+2025-07-22 02:07:38.733  INFO 11524 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Successfully waited for workers to finish.
+2025-07-22 02:07:38.739  INFO 11524 --- [SpringApplicationShutdownHook] o.s.a.r.l.SimpleMessageListenerContainer : Shutdown ignored - container is already stopped
+2025-07-22 02:07:38.741  INFO 11524 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-22 02:07:38.741  INFO 11524 --- [SpringApplicationShutdownHook] .SchemaDropperImpl$DelayedDropActionImpl : HHH000477: Starting delayed evictData of schema as part of SessionFactory shut-down'
+2025-07-22 02:07:38.747  INFO 11524 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-07-22 02:07:38.749  INFO 11524 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-07-22 13:13:47.223  INFO 7836 --- [main] c.a.mscartoes.MscartoesApplicationTests  : Starting MscartoesApplicationTests using Java 17.0.13 on DESKTOP-A9M5LTP with PID 7836 (started by anafe in C:\Users\anafe\OneDrive\Documentos\workspace-estagio\Microsserviços\projeto-microservice\mscartoes)
+2025-07-22 13:13:47.224  INFO 7836 --- [main] c.a.mscartoes.MscartoesApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-07-22 13:13:48.220  INFO 7836 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-22 13:13:48.334  INFO 7836 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 107 ms. Found 2 JPA repository interfaces.
+2025-07-22 13:13:48.606  INFO 7836 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=a20f6f1a-5142-3cdc-a6e0-f7a9ede045e3
+2025-07-22 13:13:49.013  INFO 7836 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-07-22 13:13:49.172  INFO 7836 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-07-22 13:13:49.229  INFO 7836 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-22 13:13:49.282  INFO 7836 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.9.Final
+2025-07-22 13:13:49.426  INFO 7836 --- [main] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2025-07-22 13:13:49.528  INFO 7836 --- [main] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2025-07-22 13:13:50.029  INFO 7836 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-07-22 13:13:50.035  INFO 7836 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-22 13:13:50.674  WARN 7836 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-07-22 13:13:52.985  INFO 7836 --- [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-07-22 13:13:53.138  WARN 7836 --- [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-07-22 13:13:53.150  INFO 7836 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoint(s) beneath base path '/actuator'
+2025-07-22 13:13:53.249  INFO 7836 --- [main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [cursoms-rabbitmq:5672]
+2025-07-22 13:13:54.264  INFO 7836 --- [main] o.s.a.r.l.SimpleMessageListenerContainer : Broker not available; cannot force queue declarations during start: java.net.UnknownHostException: Este host não é conhecido (cursoms-rabbitmq)
+2025-07-22 13:13:54.282  INFO 7836 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [cursoms-rabbitmq:5672]
+2025-07-22 13:13:54.295  INFO 7836 --- [main] c.a.mscartoes.MscartoesApplicationTests  : Started MscartoesApplicationTests in 7.485 seconds (JVM running for 8.222)
+2025-07-22 13:13:54.525  INFO 7836 --- [SpringApplicationShutdownHook] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-07-22 13:13:54.528  INFO 7836 --- [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application MSCARTOES with eureka with status DOWN
+2025-07-22 13:13:54.532  INFO 7836 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Waiting for workers to finish.
+2025-07-22 13:13:54.532  INFO 7836 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Successfully waited for workers to finish.
+2025-07-22 13:13:54.542  INFO 7836 --- [SpringApplicationShutdownHook] o.s.a.r.l.SimpleMessageListenerContainer : Shutdown ignored - container is already stopped
+2025-07-22 13:13:54.543  INFO 7836 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-22 13:13:54.544  INFO 7836 --- [SpringApplicationShutdownHook] .SchemaDropperImpl$DelayedDropActionImpl : HHH000477: Starting delayed evictData of schema as part of SessionFactory shut-down'
+2025-07-22 13:13:54.550  INFO 7836 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-07-22 13:13:54.552  INFO 7836 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-07-22 13:14:39.646  INFO 21700 --- [main] c.a.mscartoes.MscartoesApplicationTests  : Starting MscartoesApplicationTests using Java 17.0.13 on DESKTOP-A9M5LTP with PID 21700 (started by anafe in C:\Users\anafe\OneDrive\Documentos\workspace-estagio\Microsserviços\projeto-microservice\mscartoes)
+2025-07-22 13:14:39.648  INFO 21700 --- [main] c.a.mscartoes.MscartoesApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-07-22 13:14:40.801  INFO 21700 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-22 13:14:40.962  INFO 21700 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 153 ms. Found 2 JPA repository interfaces.
+2025-07-22 13:14:41.240  INFO 21700 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=a20f6f1a-5142-3cdc-a6e0-f7a9ede045e3
+2025-07-22 13:14:41.730  INFO 21700 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-07-22 13:14:41.951  INFO 21700 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-07-22 13:14:42.035  INFO 21700 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-22 13:14:42.111  INFO 21700 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.9.Final
+2025-07-22 13:14:42.293  INFO 21700 --- [main] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2025-07-22 13:14:42.419  INFO 21700 --- [main] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2025-07-22 13:14:42.880  INFO 21700 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-07-22 13:14:42.887  INFO 21700 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-22 13:14:43.613  WARN 21700 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-07-22 13:14:46.260  INFO 21700 --- [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-07-22 13:14:46.383  WARN 21700 --- [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-07-22 13:14:46.394  INFO 21700 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoint(s) beneath base path '/actuator'
+2025-07-22 13:14:46.477  INFO 21700 --- [main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [cursoms-rabbitmq:5672]
+2025-07-22 13:14:47.498  INFO 21700 --- [main] o.s.a.r.l.SimpleMessageListenerContainer : Broker not available; cannot force queue declarations during start: java.net.UnknownHostException: Este host não é conhecido (cursoms-rabbitmq)
+2025-07-22 13:14:47.503  INFO 21700 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [cursoms-rabbitmq:5672]
+2025-07-22 13:14:47.517  INFO 21700 --- [main] c.a.mscartoes.MscartoesApplicationTests  : Started MscartoesApplicationTests in 8.313 seconds (JVM running for 9.096)
+2025-07-22 13:14:47.708  INFO 21700 --- [SpringApplicationShutdownHook] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-07-22 13:14:47.710  INFO 21700 --- [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application MSCARTOES with eureka with status DOWN
+2025-07-22 13:14:47.713  INFO 21700 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Waiting for workers to finish.
+2025-07-22 13:14:47.714  INFO 21700 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Successfully waited for workers to finish.
+2025-07-22 13:14:47.723  INFO 21700 --- [SpringApplicationShutdownHook] o.s.a.r.l.SimpleMessageListenerContainer : Shutdown ignored - container is already stopped
+2025-07-22 13:14:47.724  INFO 21700 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-22 13:14:47.725  INFO 21700 --- [SpringApplicationShutdownHook] .SchemaDropperImpl$DelayedDropActionImpl : HHH000477: Starting delayed evictData of schema as part of SessionFactory shut-down'
+2025-07-22 13:14:47.731  INFO 21700 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-07-22 13:14:47.733  INFO 21700 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

@@ -1,0 +1,26 @@
+spring:
+  application:
+      name: eurekaserver
+  security: # configuração basica de segurança com spring segurity
+    basic:
+      enabled: true
+    user:
+      name: cursoms-eureka-user # a parti dessa configuração agora é necessario informa o name e a senha para entrar na pagina do eureka
+      password: ecok-user-eeuramssur
+
+server:
+  port: 8761  #porta fixa
+
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false
+
+
+
+# url para acessar o eureka:  localhost:8761
+
+# Criar o .jar do projeto ./mvnw clean package -DskipTestes
+# cd target  entra na pasta que tem o .jar da aplicação
+# ls lista as coisas dela
+# java -jar .\eurekaserver-0.0.1-SNAPSHOT.jar  rota o .jar da aplicação. OBS: .\eurekaserver-0.0.1-SNAPSHOT.jar esse caminho pode mudar.
